@@ -45,7 +45,7 @@ Suggestions are welcome through GitHub Issues and Pull Requests.
 
 - Journal guides: https://manusights.com/journal-guides
 - Resource library: https://manusights.com/resources
-- Expert review: https://manusights.com
+- AI pre-submission review: https://manusights.com
 
 
 ## Curated collections
